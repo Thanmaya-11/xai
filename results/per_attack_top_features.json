@@ -1,0 +1,254 @@
+{
+  "DoS": [
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mean_abs_shap": 4.21845
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 4.11673
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "mean_abs_shap": 2.19874
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 1.02872
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "mean_abs_shap": 0.65135
+    },
+    {
+      "feature": "Packet Length Mean",
+      "mean_abs_shap": 0.64039
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "mean_abs_shap": 0.56109
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "mean_abs_shap": 0.46434
+    },
+    {
+      "feature": "FIN Flag Count",
+      "mean_abs_shap": 0.43111
+    },
+    {
+      "feature": "Down/Up Ratio",
+      "mean_abs_shap": 0.40134
+    }
+  ],
+  "PortScan": [
+    {
+      "feature": "Fwd Packet Length Mean",
+      "mean_abs_shap": 3.63456
+    },
+    {
+      "feature": "Packet Length Mean",
+      "mean_abs_shap": 2.00602
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "mean_abs_shap": 1.70676
+    },
+    {
+      "feature": "Bwd Packets/s",
+      "mean_abs_shap": 1.58989
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "mean_abs_shap": 1.3203
+    },
+    {
+      "feature": "ACK Flag Count",
+      "mean_abs_shap": 1.08608
+    },
+    {
+      "feature": "PSH Flag Count",
+      "mean_abs_shap": 0.96985
+    },
+    {
+      "feature": "Packet Length Variance",
+      "mean_abs_shap": 0.93613
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "mean_abs_shap": 0.84923
+    },
+    {
+      "feature": "Flow IAT Max",
+      "mean_abs_shap": 0.83124
+    }
+  ],
+  "BruteForce": [
+    {
+      "feature": "min_seg_size_forward",
+      "mean_abs_shap": 3.62653
+    },
+    {
+      "feature": "Total Backward Packets",
+      "mean_abs_shap": 2.73428
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 1.54083
+    },
+    {
+      "feature": "Packet Length Mean",
+      "mean_abs_shap": 1.46919
+    },
+    {
+      "feature": "Flow IAT Max",
+      "mean_abs_shap": 1.26057
+    },
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 1.13928
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "mean_abs_shap": 0.93127
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "mean_abs_shap": 0.78904
+    },
+    {
+      "feature": "Fwd PSH Flags",
+      "mean_abs_shap": 0.72962
+    },
+    {
+      "feature": "Packet Length Variance",
+      "mean_abs_shap": 0.59444
+    }
+  ],
+  "WebAttack": [
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 5.55891
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "mean_abs_shap": 2.72623
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 2.70721
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "mean_abs_shap": 2.66209
+    },
+    {
+      "feature": "Fwd IAT Min",
+      "mean_abs_shap": 2.49057
+    },
+    {
+      "feature": "Flow IAT Min",
+      "mean_abs_shap": 1.54875
+    },
+    {
+      "feature": "Flow IAT Max",
+      "mean_abs_shap": 0.47005
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "mean_abs_shap": 0.29532
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "mean_abs_shap": 0.28343
+    },
+    {
+      "feature": "Active Max",
+      "mean_abs_shap": 0.27602
+    }
+  ],
+  "Bot": [
+    {
+      "feature": "Init_Win_bytes_backward",
+      "mean_abs_shap": 2.99365
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mean_abs_shap": 2.78871
+    },
+    {
+      "feature": "Bwd IAT Min",
+      "mean_abs_shap": 2.2077
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "mean_abs_shap": 2.06469
+    },
+    {
+      "feature": "Flow Duration",
+      "mean_abs_shap": 1.87688
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 1.78814
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "mean_abs_shap": 0.94877
+    },
+    {
+      "feature": "Flow IAT Max",
+      "mean_abs_shap": 0.84457
+    },
+    {
+      "feature": "Bwd IAT Std",
+      "mean_abs_shap": 0.65431
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "mean_abs_shap": 0.62127
+    }
+  ],
+  "Infiltration": [
+    {
+      "feature": "Fwd Packet Length Mean",
+      "mean_abs_shap": 2.56113
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "mean_abs_shap": 2.12705
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mean_abs_shap": 1.93539
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "mean_abs_shap": 1.60544
+    },
+    {
+      "feature": "Fwd IAT Mean",
+      "mean_abs_shap": 1.49707
+    },
+    {
+      "feature": "Min Packet Length",
+      "mean_abs_shap": 1.39995
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "mean_abs_shap": 0.6746
+    },
+    {
+      "feature": "min_seg_size_forward",
+      "mean_abs_shap": 0.55452
+    },
+    {
+      "feature": "Init_Win_bytes_forward",
+      "mean_abs_shap": 0.51656
+    },
+    {
+      "feature": "Fwd Packet Length Min",
+      "mean_abs_shap": 0.414
+    }
+  ]
+}
