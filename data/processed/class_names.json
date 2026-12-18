@@ -1,0 +1,9 @@
+[
+  "BENIGN",
+  "DoS",
+  "PortScan",
+  "BruteForce",
+  "WebAttack",
+  "Bot",
+  "Infiltration"
+]
